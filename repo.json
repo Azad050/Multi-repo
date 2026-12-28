@@ -1,0 +1,8 @@
+{
+  "name": "Azad Multi Repo",
+  "description": "Bengali, Hindi and English extensions",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Azad050/Multi-repo/main/plugins.json"
+  ]
+}
